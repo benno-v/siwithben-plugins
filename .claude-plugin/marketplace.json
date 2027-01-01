@@ -17,7 +17,7 @@
       "description": "Project charter, WBS with PERT estimates, risk register, executive translator, project summary, weekly priorities, risk update, stakeholder email and Gantt chart (HTML, Excel, PowerPoint) skills for project managers."
     },
     {
-      "name": "claude-setup-kit",
+      "name": "setup-kit",
       "source": "./plugins/claude-setup-kit",
       "description": "Set Claude up in 7 steps: global, project and folder (CLAUDE.md) instruction templates, a PM project folder creator and a setup check with a scorecard."
     },
@@ -39,5 +39,8 @@
       "version": "1.1.0",
       "description": "Project Plan Generator: a client-ready Gantt, milestone tracker and status snapshot as Excel, HTML, PowerPoint and PDF, from a project brief or your PM tool. Lives in its own public repo."
     }
-  ]
+  ],
+  "renames": {
+    "claude-setup-kit": "setup-kit"
+  }
 }

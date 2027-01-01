@@ -1,6 +1,6 @@
 {
-  "name": "claude-setup-kit",
-  "version": "0.1.0",
+  "name": "setup-kit",
+  "version": "0.2.0",
   "description": "Set Claude up properly in 7 steps: fill-in templates for global, project and folder (CLAUDE.md) instructions, a skill that creates a ready-to-use PM project folder, and a skill that checks your current setup and suggests fixes. Works in Claude Code and Claude Cowork. By Benjamin Vermeulen, @SIwithBen.",
   "author": {
     "name": "Benjamin Vermeulen",
@@ -20,5 +20,6 @@
     "projects",
     "setup",
     "skills"
-  ]
+  ],
+  "displayName": "Claude Setup Kit"
 }

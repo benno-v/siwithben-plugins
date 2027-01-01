@@ -63,13 +63,13 @@ Open [templates/scheduled-tasks.md](templates/scheduled-tasks.md) and create thr
 - **Sweep**: weekdays at 08:00, 12:30 and 16:30, in Proposed-only mode, so nothing reaches my Open list without me.
 - **Friday review**: Fridays at 15:00.
 
-Scheduled tasks only run while the Claude desktop app is open ([Use Claude Cowork](https://support.claude.com/en/articles/15520349-use-claude-cowork-on-web-desktop-and-mobile)). If one doesn't run, nothing is lost: the next sweep reads everything since the "Last sweep" line.
+Scheduled tasks can now run in the cloud, but these three use a folder on your computer. So they only run while your computer is awake and the Claude desktop app is open ([Schedule tasks in Cowork](https://claude.com/docs/cowork/scheduled-tasks)). If one doesn't run, nothing is lost: the next sweep reads everything since the "Last sweep" line.
 
 ## How the dashboard writes back
 
 I wanted the dashboard to be the place I tick things off, but `TASKS.md` stays the single source of truth. Here's why it works the way it does:
 
-- **The page can't write your files.** A Claude artifact can keep text data in its own artifact storage (personal or shared, up to 20 MB, text only), but not in the browser's local storage and not in local files. That applies to Cowork artifacts created on or after 19 August 2026 too; Cowork "live artifacts" from before that date are view only now. Sources: [What are artifacts and how do I use them](https://support.claude.com/en/articles/17153992-what-are-artifacts-and-how-do-i-use-them) and [Use artifacts in Claude Cowork](https://support.claude.com/en/articles/14729249-use-artifacts-in-claude-cowork).
+- **The page can't write your files.** A Claude artifact can keep text data in its own artifact storage (personal or shared), but not in the browser's local storage and not in local files. That applies to Cowork artifacts created on or after 19 August 2026 too; Cowork "live artifacts" from before that date are view only now. Sources: [What are artifacts and how do I use them](https://support.claude.com/en/articles/17153992-what-are-artifacts-and-how-do-i-use-them) and [Use artifacts in Claude Cowork](https://support.claude.com/en/articles/14729249-use-artifacts-in-claude-cowork).
 - **So it hands the changes back to Claude.** The [Claude Code artifacts docs](https://code.claude.com/docs/en/artifacts.md) recommend exactly this: an export control that produces text you paste back, so what you did on the page flows into the session. **Copy changes** gives you a block like this:
 
   ````
@@ -121,7 +121,7 @@ So before anything from the tracker goes into a status report or an email:
 | A source shows as "Not checked" | The connector isn't connected or failed. Connect it under Settings > Connectors and sweep again. |
 | The sweep missed a task | It only tracks clear commitments. If it was a passing remark, it's under "Not tracked"; ask Claude to add it, or use **Add task** on the dashboard. |
 | The wrong owner on a task | Edit it on the dashboard and paste the changes back, then check its Source. If it came from a paragraph with two names, that's the validation checkpoint doing its job. |
-| The scheduled sweep didn't run | Scheduled tasks need the desktop app open. The next sweep catches up from "Last sweep". |
+| The scheduled sweep didn't run | These tasks use a folder, so your computer must be awake with the desktop app open. The next sweep catches up from "Last sweep". |
 | "the 'Open' table must have the columns ..." | A column was renamed or removed by hand. Restore the header row from [templates/TASKS.md](templates/TASKS.md). |
 | I edited TASKS.md by hand and something broke | `python3 scripts/tasks_md.py validate --tasks TASKS.md` lists duplicate IDs, statuses and dates that need fixing. The last 5 versions are in `.task-tracker-backups/`. |
 

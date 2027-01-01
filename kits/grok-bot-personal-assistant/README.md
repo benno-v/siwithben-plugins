@@ -8,7 +8,7 @@ This is the setup from my video [How I Use GrokBot as My Personal Assistant](htt
 
 *By Benjamin Vermeulen, SI with Ben ([@SIwithBen](https://www.youtube.com/@SIwithBen)).*
 
-**Version 1.0.0.** Treat it as a starting point and decide your own approval rules before you hand anything over.
+**Version 1.1.0.** Treat it as a starting point and decide your own approval rules before you hand anything over.
 
 ## The video
 
@@ -40,7 +40,7 @@ This is the setup from my video [How I Use GrokBot as My Personal Assistant](htt
 
 ## Requirements
 
-- **Grok Bot access.** In the video it comes with the unified X subscription (Premium, Super or Ultra). Check [x.ai/bot](https://x.ai/bot) for current availability.
+- **Grok Bot access.** It comes with the Premium, Super and Ultra plans (checked 1 January 2027). Check [grok.com/product/bot](https://grok.com/product/bot) for current availability.
 - **Connectors, only the ones you need.** I use Gmail, Google Calendar, Google Drive and Notion. A budgeting app is optional. The checklist covers each one.
 - Time: about an hour for the primary bot, the connectors and your first sub-bot; add the rest over a week or two.
 
@@ -56,6 +56,8 @@ This is the setup from my video [How I Use GrokBot as My Personal Assistant](htt
 ## Staying in control
 
 - **Drafts first.** Email replies and messages come to you as drafts. Leave drafts ON.
+- **Back your rules up in the settings.** A prompt is a request. An "Ask first" rule in **Settings > General**, under **Bot** and **Custom rules**, makes the app stop and ask. Keep **Auto-review** on.
+- **Don't save a card to the bot's Vault.** A saved card can be filled in at checkout without asking you again.
 - **A yes before spending.** The bots fill baskets and compare prices. Buying needs your yes to that exact item and price.
 - **Only low-risk work runs alone.** Summaries, research and reminders to you.
 - **Keep sensitive access closed.** I keep my bank accounts disconnected and pull spending through a separate budgeting app. You decide yours.
@@ -74,7 +76,7 @@ This is the setup from my video [How I Use GrokBot as My Personal Assistant](htt
 ## Featured in
 
 - Video: [How I Use GrokBot as My Personal Assistant](https://youtu.be/UBX3qXaFlgw)
-- Grok Bot docs: [Skills, routines and automations](https://docs.x.ai/grok-bot/skills-routines-and-automations)
+- Grok Bot docs: [Skills, routines and automations](https://docs.grok.com/grok-bot/skills-routines-and-automations)
 - Channel: [youtube.com/@SIwithBen](https://www.youtube.com/@SIwithBen)
 
 ## Licence

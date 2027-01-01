@@ -2,7 +2,11 @@
 
 Where this goes: a scheduled task in Claude Cowork, in the Claude desktop app. Create one scheduled task per block below, give it access to the folder that holds your `TASKS.md`, and paste the prompt.
 
-Scheduled tasks only run while the Claude desktop app is open. See [Use Claude Cowork on web, desktop and mobile](https://support.claude.com/en/articles/15520349-use-claude-cowork-on-web-desktop-and-mobile). If a run doesn't happen, nothing is lost: each sweep reads everything since the "Last sweep" line, however long ago that was.
+To create one, open **Scheduled** in the left sidebar, then **New task** > **Set up manually**. When you pick a folder, **Require this computer** switches on by itself. That means the task only runs while your computer is awake and the Claude desktop app is open. See [Schedule tasks in Cowork](https://claude.com/docs/cowork/scheduled-tasks).
+
+**If Claude moves a task to the cloud:** it still needs your computer for the folder, and runs can then read, change and run commands on files in that folder without asking you first. Deleting still asks. Give these tasks the tracker folder only.
+
+If a run doesn't happen, nothing is lost: each sweep reads everything since the "Last sweep" line, however long ago that was.
 
 All three only read your apps. None of them sends a message, and only the sweep writes to `TASKS.md`, and then only into "Proposed, needs approval".
 

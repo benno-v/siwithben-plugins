@@ -10,7 +10,7 @@ Featured in: [my video on one task tracker for all your apps](https://youtu.be/3
 
 ## Install
 
-Works in **Claude Code** and **Claude Cowork** (paid Claude plans: Pro, Max, Team, Enterprise). Adding the marketplace only lists the plugins; you then install just the one you want.
+Works in **Claude Code** and **Claude Cowork** (paid Claude plans: Pro, Max, Ultra, Team, Enterprise). Plugins can be added on any plan, but this one needs your files and connected apps, so use Cowork or Claude Code. Adding the marketplace only lists the plugins; you then install just the one you want.
 
 ### Claude Code
 
@@ -23,12 +23,12 @@ From a terminal: `claude plugin marketplace add benno-v/siwithben-plugins` then 
 
 To get future updates, run `/plugin`, open **Marketplaces**, select `siwithben-plugins` and choose **Update marketplace** (or **Enable auto-update**; it is off by default for non-Anthropic marketplaces).
 
-### Claude Cowork (and the Claude desktop/web app)
+### Claude app (web, desktop and Cowork)
 
-1. In the Claude desktop app, open the **Cowork** tab, then **Customize** in the left sidebar.
-2. Go to **Plugins** > **Add** > **Add marketplace** > add from a repository.
+1. In Claude, open **Customize** in the left sidebar, or go to [claude.ai/customize](https://claude.ai/customize). If your message box shows **Chat** and **Cowork**, open **Cowork** first.
+2. Go to **Plugins** > **Add** > **Add marketplace** > **Add from a repository**.
 3. Enter `benno-v/siwithben-plugins` (or `https://github.com/benno-v/siwithben-plugins`).
-4. Each plugin in the marketplace is listed separately: find **task-tracker** and click **Install**.
+4. Open **Discover**, select **task-tracker** and click **Add**.
 
 Plugins added this way are saved to your Claude account, so their skills also show up in Claude chat and (same account) in Claude Code. The scripts need code execution, so use Cowork or Claude Code for the sweep and dashboard.
 

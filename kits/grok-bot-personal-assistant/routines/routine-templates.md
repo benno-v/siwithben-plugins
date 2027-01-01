@@ -8,7 +8,7 @@ Routines are what make this a system rather than a chat: they run in the backgro
 - **Cron** is the same schedule in the compact five-field notation (minute, hour, day of month, month, day of week; Sunday is 0). It's there only to help you keep your weekly plan tidy; don't assume the app wants it. Check the schedule the bot confirms back.
 - **Times are my suggestions, not my own schedule.** The video shows what runs on which day, not the exact times. Pick times that suit your week, and always include your time zone.
 - Run each job once by hand first ([12-jobs.md](../prompts/12-jobs.md)). Press **Test** on a new routine; a test does real work, so use data you're happy for the bot to read.
-- Routine schedules must be at least five minutes apart, and a Bot can own up to 50 routines. Deleting a routine has no undo, so pause it if you're unsure. The [Grok Bot docs](https://docs.x.ai/grok-bot/skills-routines-and-automations) cover the details.
+- Routine schedules must be at least five minutes apart, and a Bot can own up to 50 routines. Deleting a routine has no undo, so pause it if you're unsure. After a while, check **When to run** on each one, because Grok Bot can also move a scheduled routine to an event. The [Grok Bot docs](https://docs.grok.com/grok-bot/skills-routines-and-automations) cover the details.
 - Each routine below ends with the approval boundary and a stale-data rule. Keep them. Check your [approval rules](../templates/approval-rules.md) match.
 
 ## Weekly rhythm (fill in your own)

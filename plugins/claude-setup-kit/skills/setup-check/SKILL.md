@@ -21,7 +21,7 @@ If you are in Claude Code or Cowork with folder access, first read what you can:
 
 Then ask the user, in one short numbered list, to paste whatever you could not read:
 
-1. Their global instructions (Settings > General > "Instructions for Claude", or `~/.claude/CLAUDE.md`)
+1. Their global instructions (Settings > Your Claude > "Instructions", or Settings > Account in the older layout, or `~/.claude/CLAUDE.md`)
 2. The instructions of one Project they use a lot
 3. A project folder's `CLAUDE.md` (or Cowork folder instructions)
 4. Their folder tree (top two levels)
@@ -79,7 +79,7 @@ Based on: <what you read or were given>
 3. ...
 
 ## Suggested instruction text
-### Global instructions (Settings > General > "Instructions for Claude")
+### Global instructions (Settings > Your Claude > "Instructions")
 <rewritten text, under about 1,500 characters, with a "What not to do" section>
 
 ### Project instructions (<project name>)
