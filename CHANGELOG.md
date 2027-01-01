@@ -4,6 +4,9 @@ All notable changes, per plugin. Versions follow [semantic versioning](https://s
 
 ## pm-toolkit
 
+### 0.3.1 (2027-01-01)
+- Install steps updated for the current Claude app, and plans corrected.
+
 ### 0.3.0 (2026-10-11)
 - Add gantt-chart skill: collects tasks from a pasted list, a CSV/Excel file or a connected PM tool (read only), normalises them to a task JSON schema and renders an interactive self-contained HTML chart, an Excel workbook with conditional-formatting bars that follow edited dates, and a 16:9 PowerPoint deck.
 - Never invents dates or durations: tasks without enough data are listed under "Unscheduled, needs dates". Finish-to-start scheduling from dependencies, critical path by total float, calendar or working days, and checks for circular or unknown dependencies, end before start and missing owners.
@@ -19,13 +22,22 @@ All notable changes, per plugin. Versions follow [semantic versioning](https://s
 
 ## task-tracker
 
+### 0.1.1 (2027-01-01)
+- Install steps updated for the current Claude app, and plans corrected.
+- Scheduled tasks: they can run in the cloud now, but a task that uses a folder still needs your computer on and the desktop app open. Added what changes when a task moves to the cloud.
+- Removed the old 20 MB artifact storage limit.
+
 ### 0.1.0 (2026-10-11)
 - First release: one TASKS.md (Open, Proposed needs approval, Done, Change log; ID, Action, Owner, Source, Raised, Due, Status, Notes) as the single source of truth.
 - sweep skill: reads Gmail, Google Calendar, Slack, Notion, ClickUp and meeting notes since the last sweep, keeps committed actions only, de-duplicates across sources and against existing rows, puts inferred or ambiguous-owner items in Proposed with a reason, never changes an owner or due date silently, and in scheduled mode only adds Proposed rows. Validation checkpoint before anything goes into a status report.
 - morning-brief skill (read only, never sends) and dashboard skill: self-contained HTML with KPI cards, tick boxes for open tasks only, inline edits, an approval panel with Approve, Reject and Edit and no tick boxes, and Copy changes / Download changes. Pasted changes are applied by script with a revision check over the task rows, per-row snapshot checks, dry run, change log and the last 5 timestamped backups; the same block is never applied twice, and nothing is written with duplicate IDs or if TASKS.md changed during the apply. Optional mirror to a Notion database on request.
 - Python 3 standard library scripts (tasks_md.py, render_dashboard.py, apply_changes.py), paste-ready Cowork scheduled tasks, SETUP-PACK.md, fictional five-source sample data and unit tests; tests run in CI.
 
-## claude-setup-kit
+## setup-kit (called claude-setup-kit until 0.1.0)
+
+### 0.2.0 (2027-01-01)
+- Install name changed to `setup-kit`, because Claude now reserves names that start with "claude-". A rename entry in the marketplace moves existing installs over. The commands are now `/setup-kit:pm-project-init` and `/setup-kit:setup-check`.
+- Updated where the global instructions live in Claude's settings. Install steps updated for the current Claude app, and plans corrected.
 
 ### 0.1.0 (2026-10-11)
 - First release: templates for global instructions, project instructions and a project folder CLAUDE.md; pm-project-init skill with a stdlib Python script that creates a PM project folder and never overwrites existing files; setup-check skill that scores a setup against the 7 steps and only proposes changes.
@@ -36,6 +48,9 @@ All notable changes, per plugin. Versions follow [semantic versioning](https://s
 - Listed in this marketplace via a git URL source. Release notes live in that repo's CHANGELOG (PDF output, milestones on the Gantt, robust HTML preview).
 
 ## kits/grok-bot-starter-skills
+
+### 1.2.1 (2027-01-01)
+- Updated for the current Grok Bot app: Private skills under Connect apps, routines under Details, the Test button, "Ask first" rules, event triggers and the new grok.com addresses.
 
 ### 1.2.0 (2026-10-11)
 - Add notes-to-tasks skill: extracts only committed actions from messy notes, meeting transcripts, Slack and email threads; merges duplicates across sources; resolves relative due dates from each note's own date; flags missing owners and vague dates; lists ideas, maybes and questions separately. Proposes only; after approval adds rows to the Notion Action List (duplicate check on task and owner) or offers a CSV. Paste-ready weekday 17:30 routine that writes nothing.
@@ -50,6 +65,11 @@ All notable changes, per plugin. Versions follow [semantic versioning](https://s
 - CI: scripts/check_kits.py now validates skill frontmatter (name matches folder, description says when to use it) and that each skill states an approval boundary.
 
 ## kits/grok-bot-personal-assistant
+
+### 1.1.0 (2027-01-01)
+- Added a settings section to the approval rules: Auto-review, "Ask first" rules, Allow once, and not saving a card to the Vault.
+- Checklist covers the Finance connector and routines that start on events. Shopper never saves a card.
+- Updated plans and the new grok.com addresses.
 
 ### 1.0.0 (2026-10-27)
 - First release: the setup from the video "How I Use GrokBot as My Personal Assistant" as generic prompts. Primary-bot setup prompt that interviews you first, one prompt for each of six sub-bots (fitness coach, food bot, money bot, inbox bot, research bot, personal shopper), the 12 jobs as ready-to-paste prompts, eleven routine templates with plain-English schedules and cron-style notation, an approval-rules template with a paste-ready rules block, and a connector setup checklist (Gmail, Google Calendar, Google Drive, Notion, budgeting app, Grok's own computer) with a test for each step.
@@ -73,6 +93,9 @@ All notable changes, per plugin. Versions follow [semantic versioning](https://s
 - scripts/check_plugins.py accepts external github/url plugin sources; added scripts/preview/ HTML templates for 1200x630 preview images.
 
 ## pm-status-report
+
+### 0.1.1 (2027-01-01)
+- Install steps updated for the current Claude app, and plans corrected.
 
 ### 0.1.0 (2026-10-11)
 - First release: status-report skill (fixed one-page layout with RAG rating).

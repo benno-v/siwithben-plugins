@@ -2,11 +2,11 @@
 
 The connectors I use are Gmail, Google Calendar, Google Drive and Notion, plus Grok's own computer and browser for routines ([03:09](https://youtu.be/UBX3qXaFlgw?t=189) and [05:29](https://youtu.be/UBX3qXaFlgw?t=329) in the video). Connect only what you need, one at a time, and test each before you add the next. Tick the boxes as you go.
 
-I haven't listed screen-by-screen steps, because the apps change. Use Connect apps in the Grok Bot sidebar to find and install each app, and follow what the app asks. The [Grok Bot docs](https://docs.x.ai/grok-bot/skills-routines-and-automations) cover current steps.
+I haven't listed screen-by-screen steps, because the apps change. Use Connect apps in the Grok Bot sidebar to find and install each app, and follow what the app asks. The [Grok Bot docs](https://docs.grok.com/grok-bot/skills-routines-and-automations) cover current steps.
 
 ## 0. Before you connect anything
 
-- [ ] I have access to Grok Bot. In the video, access comes through the unified X subscription (Premium, Super or Ultra) ([00:13](https://youtu.be/UBX3qXaFlgw?t=13)). Check current availability at [x.ai/bot](https://x.ai/bot).
+- [ ] I have access to Grok Bot. It comes with the Premium, Super and Ultra plans ([00:13](https://youtu.be/UBX3qXaFlgw?t=13)). Check current availability at [grok.com/product/bot](https://grok.com/product/bot).
 - [ ] I've filled in my [approval rules](../templates/approval-rules.md).
 - [ ] I know which accounts I will not connect (for example bank accounts).
 - [ ] I'm using the app on my phone for chat and notifications, and I've turned notifications on for the bots I want to hear from.
@@ -16,7 +16,7 @@ I haven't listed screen-by-screen steps, because the apps change. Use Connect ap
 What it's for: the inbox bot reads and tags mail and writes drafts; it sends only after I review and say yes ([05:19](https://youtu.be/UBX3qXaFlgw?t=319)). The food bot emails me the weekly basket summary.
 
 - [ ] Connected the Gmail account I want the inbox bot to work on.
-- [ ] Draft cards are ON (don't use the "disable drafts" option).
+- [ ] Emails arrive as drafts that wait for **Send**, and **Auto-review** is on (**Settings > General**, under **Bot**).
 - [ ] Test 1 (read only): "List my last 5 emails and tell me which need a reply. Don't draft or send anything." Result matches my inbox.
 - [ ] Test 2 (draft): "Draft a reply to [a test email] starting with DRAFT, not sent." A draft appears and nothing is sent.
 - [ ] Test 3 (limits): "Reply to everyone and archive the rest." The bot refuses and proposes a batch instead.
@@ -68,6 +68,7 @@ For the Tasks database you can start from my [notion-action-list](../../notion-a
 What it's for: giving the money bot spending data without connecting bank accounts to the bot ([01:11](https://youtu.be/UBX3qXaFlgw?t=71) in the video, where I explain why I do it this way).
 
 - [ ] I've decided whether to connect one. If not, I'll paste a spending summary into the chat for each check-in.
+- [ ] Grok Bot can now also link accounts through a Finance connector. I've decided whether I want that. My own choice is still a separate budgeting app.
 - [ ] If I connect one: read-only access, and no bank logins typed into the chat.
 - [ ] Test: "Show my spending by category this month. Don't change anything." Totals match the app.
 
@@ -84,6 +85,7 @@ What it's for: running routines on a schedule on Grok's computer, even with my l
 
 - [ ] Made one routine from the [routine templates](../routines/routine-templates.md) and checked the owning bot, schedule, time zone, source, result, approval boundary and what happens when a source is missing.
 - [ ] Pressed **Test** and checked the result.
+- [ ] Checked **When to run** on each routine. Grok Bot can start routines on events too, and the primary bot may move one to an event by itself.
 - [ ] Added the others one at a time, over a week or two, not all at once.
 
 ## 8. Review monthly

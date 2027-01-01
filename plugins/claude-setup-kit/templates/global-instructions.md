@@ -1,4 +1,4 @@
-> Where this goes: Claude app, Settings > General > "Instructions for Claude" (applies to every conversation, and to Cowork in the new experience). In Claude Code, put it in `~/.claude/CLAUDE.md`.
+> Where this goes: Claude app, Settings > Your Claude > "Instructions", or Settings > Account in the older layout (applies to every conversation, and to Cowork in the new experience). In Claude Code, put it in `~/.claude/CLAUDE.md`.
 
 # Global instructions (about me)
 

@@ -10,7 +10,7 @@ Featured in: [Claude for Beginners: Skills, Connectors & Plugin](https://www.you
 
 ## Install
 
-Works in **Claude Code** and **Claude Cowork** (paid Claude plans: Pro, Max, Team, Enterprise). Adding the marketplace only lists the plugins; you then install just the one you want.
+Works in **Claude Code** and **Claude Cowork** (paid Claude plans: Pro, Max, Ultra, Team, Enterprise). Plugins can be added on any plan, and the skills that only need text also work in a normal chat. Adding the marketplace only lists the plugins; you then install just the one you want.
 
 ### Claude Code
 
@@ -23,12 +23,12 @@ In a session, `/plugin install` opens the plugin's details so you can pick a sco
 
 To get future updates, run `/plugin`, open **Marketplaces**, select `siwithben-plugins` and choose **Update marketplace** (or **Enable auto-update**; it is off by default for non-Anthropic marketplaces).
 
-### Claude Cowork (and the Claude desktop/web app)
+### Claude app (web, desktop and Cowork)
 
-1. In the Claude desktop app, open the **Cowork** tab, then **Customize** in the left sidebar.
-2. Go to **Plugins** → **Add** → **Add marketplace** → add from a repository.
+1. In Claude, open **Customize** in the left sidebar, or go to [claude.ai/customize](https://claude.ai/customize). If your message box shows **Chat** and **Cowork**, open **Cowork** first.
+2. Go to **Plugins** > **Add** > **Add marketplace** > **Add from a repository**.
 3. Enter `benno-v/siwithben-plugins` (or `https://github.com/benno-v/siwithben-plugins`).
-4. Each plugin in the marketplace is listed separately: find **pm-status-report** and click **Install**.
+4. Open **Discover**, select **pm-status-report** and click **Add**.
 
 Plugins added this way are saved to your Claude account, so their skills also show up in Claude chat and (same account) in Claude Code. Use **Check for updates** on the marketplace, or turn on **Sync automatically**.
 

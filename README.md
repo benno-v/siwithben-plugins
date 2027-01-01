@@ -8,7 +8,7 @@ I make practical plugins for project managers and busy professionals, to go with
 |---|---|
 | [pm-status-report](plugins/pm-status-report) | Rough notes → consistent weekly status report with RAG rating |
 | [pm-toolkit](plugins/pm-toolkit) | Charter, WBS + PERT, risk register, exec translator, project summary, weekly priorities, risk update, stakeholder email, Gantt chart |
-| [claude-setup-kit](plugins/claude-setup-kit) | Set Claude up in 7 steps: global, project and folder (CLAUDE.md) instruction templates, a PM project folder creator and a setup check |
+| [setup-kit](plugins/claude-setup-kit) (Claude Setup Kit) | Set Claude up in 7 steps: global, project and folder (CLAUDE.md) instruction templates, a PM project folder creator and a setup check |
 | [task-tracker](plugins/task-tracker) | One TASKS.md for every committed action from Gmail, Calendar, Slack, Notion, ClickUp and meeting notes: sweep, morning brief and a tick-box dashboard ([setup pack](plugins/task-tracker/SETUP-PACK.md)) |
 | [ai-pm-project-plan](https://github.com/benno-v/ai-pm-project-plan) | Client-ready Gantt with milestones, tracker and status snapshot as HTML, PowerPoint, Excel and PDF (lives in its own public repo) |
 
@@ -23,15 +23,15 @@ Adding the marketplace only lists the plugins. Then install just the ones you wa
 /plugin install pm-toolkit@siwithben-plugins
 ```
 
-Swap `pm-toolkit` for `pm-status-report` (or install both). Terminal equivalent: `claude plugin marketplace add benno-v/siwithben-plugins` then `claude plugin install pm-toolkit@siwithben-plugins`.
+Swap `pm-toolkit` for `pm-status-report` (or install more than one). Terminal equivalent: `claude plugin marketplace add benno-v/siwithben-plugins` then `claude plugin install pm-toolkit@siwithben-plugins`.
 
-**Claude Cowork**
+**Claude app (web, desktop and Cowork)**
 
-1. In the Claude desktop app, open the **Cowork** tab, then **Customize**.
-2. **Plugins** → **Add** → **Add marketplace**, and enter `benno-v/siwithben-plugins`.
-3. Each plugin is listed separately; click **Install** on the one you want.
+1. In Claude, open **Customize** in the left sidebar. If your message box shows **Chat** and **Cowork**, open **Cowork** first.
+2. **Plugins** → **Add** → **Add marketplace** → **Add from a repository**, and enter `benno-v/siwithben-plugins`.
+3. Open **Discover**, select the plugin you want and click **Add**.
 
-Plugins added in Cowork are saved to your Claude account, so their skills also work in Claude chat and in Claude Code (same account). Requires a paid Claude plan.
+Plugins you add here are saved to your Claude account, so their skills also work in chat, Cowork and Claude Code (same account). Plugins can be added on any plan. Cowork and Claude Code need a paid one.
 
 ## For organisations
 

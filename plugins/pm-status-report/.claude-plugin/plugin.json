@@ -1,6 +1,6 @@
 {
   "name": "pm-status-report",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "description": "Turn rough project notes into a consistent, executive-ready weekly status report with a RAG rating Works in Claude Code and Claude Cowork. By Benjamin Vermeulen, @SIwithBen.",
   "author": {
     "name": "Benjamin Vermeulen",

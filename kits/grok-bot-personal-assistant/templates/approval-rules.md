@@ -67,7 +67,19 @@ Always:
 - Keep my private information private.
 ```
 
-## 4. Review
+## 4. Back it up in the app's settings
+
+The rules above are instructions in a chat. Grok Bot also has settings that stop an action until you say yes. Use both (checked 1 January 2027):
+
+- Go to **Settings > General**. Under **Bot**, keep **Auto-review** on. With it off, actions run without checks.
+- Under **Custom rules**, add an "Ask first" rule for sending, deleting, booking and buying. "Ask first" wins when two rules disagree.
+- On an approval card, choose **Allow once**. **Always allow** saves a rule, and the bot stops asking.
+- Don't save a payment card to the bot's Vault. A saved card can be filled in at checkout without a new approval. Check **Settings > Vault** and remove any card you don't want there.
+- Leave "Let this routine buy" off on every routine.
+
+The [approvals page](https://docs.grok.com/grok-bot/approvals-security-and-privacy) in the Grok Bot docs has the current details.
+
+## 5. Review
 
 Once a month (or when something changes):
 

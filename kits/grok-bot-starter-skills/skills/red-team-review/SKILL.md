@@ -101,4 +101,4 @@ If you red-team things often, give this its own Bot so it always comes at your w
 2. For its description, use: "Adversarial reviewer. Steelmans first, then critiques assumptions, failure modes, risks, missing evidence and objections, with severity tags, a verdict and top 3 fixes. Reviews only, never edits the work, never invents facts."
 3. Make sure the red-team-review skill is in your private skills (private skills are one library shared by all your Bots).
 4. Connect only what it needs to read. Most of the time that's nothing: just paste the work into the chat.
-5. To use it from another chat, mention the Bot with `@Red Team` and ask it to review something, or reference the skill with `/red-team-review`.
+5. To use it from another chat, mention the Bot with `@Red Team` and ask it to review something, or ask for the red-team-review skill by name.
